@@ -1,1 +1,1 @@
-devpi-client==7.3.0
+devpi-client==7.4.0
